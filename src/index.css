@@ -1,0 +1,153 @@
+
+.con {
+  width:100%;
+  height: 522px;
+  border: solid rgb(134, 181, 38);
+  
+}
+
+
+nav {
+  background-color: #007bff;
+  padding: 12px;
+  width: 1266px;
+  text-align: right;
+  font-size: 20px;
+
+  
+ 
+}
+
+nav a {
+  color: white;
+ text-align:right;
+  font-weight: bold;
+  margin-right: 10px;
+  
+ 
+}
+
+
+h2 {
+  text-align: center;
+  color: #333;
+}
+
+form input {
+  width: 50%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+form input:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+button {
+  width: 50%;
+  padding: 10px;
+  background-color: #0056b3;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+
+.one {
+  padding: 20px;
+  text-align: center;
+  background-color: #e3f2fd;
+  border-radius: 8px;
+}
+
+.end{
+   margin: 0;
+  background-color:#b64e4e;
+  width: 500px;
+  height: 92%;
+  padding: 20px;
+  border: solid rgb(41, 80, 90);
+  overflow: scroll;
+  font-size: 100%;
+  
+  
+}
+
+.two{
+    width: 550px;
+    height: 504px;
+    position:absolute;
+    right: 30%;
+    background-color: #87aac3;
+    border-radius: 20px;
+    text-align: center;
+    
+}
+
+.marquee {
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  box-sizing: border-box;
+  background: #0d8d58;
+  color: white;
+  padding: 10px;
+  border-radius: 100px;
+}
+
+.marquee span {
+  display: inline-block;
+  width: 1266px;
+  padding-left: 100%;
+  
+  animation: scroll 50s linear infinite;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+.IM{
+ 
+    height: 400px;
+    width: 400px;
+    position: absolute;
+    right: 5px;
+    top: 100PX;
+}
+.IN{
+    height: 400px;
+    width: 400px;
+    position: absolute;
+    right:340px;
+    top: 100PX;
+    
+}
+
+.p2{
+    height: 200px;
+    width: 700px;
+    position: absolute;
+    right: 5px;
+    top: 500px;
+}
+
+body{
+     background-color: #5b0f38;
+     height: 300px;
+     width: 200;
+}
